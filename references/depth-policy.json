@@ -1,0 +1,37 @@
+{
+  "version": "1.4.0",
+  "counting": "Character counts are informational only. Assess completeness through original-question evidence, reasoning and useful conclusions; never pad to a target length.",
+  "scopes": {
+    "single": {
+      "analysis_min_chars": 0,
+      "weekly_min_chars": 0
+    },
+    "topic": {
+      "analysis_min_chars": 0,
+      "weekly_min_chars": 0
+    },
+    "full_paper": {
+      "analysis_min_chars": 0,
+      "weekly_min_chars": 0
+    }
+  },
+  "combined_paper": {
+    "analysis_min_chars": 0,
+    "weekly_min_chars": 0,
+    "analysis_min_subheadings": 0,
+    "analysis_min_body_blocks": 2,
+    "day_min_chars": 0,
+    "analysis_min_findings": 1
+  },
+  "analysis_min_subheadings": 0,
+  "analysis_min_body_blocks": 2,
+  "day_min_chars": 0,
+  "evidence": {
+    "analysis_min_chars": 0,
+    "weekly_min_chars": 0,
+    "analysis_min_subheadings": 0,
+    "analysis_min_body_blocks": 2,
+    "day_min_chars": 0,
+    "analysis_min_findings": 1
+  }
+}
