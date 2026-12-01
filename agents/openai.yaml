@@ -1,0 +1,4 @@
+interface:
+  display_name: "研趣公共课历年真题"
+  short_description: "从研趣服务器读取真题，支持逐题练习、错题复盘和带七天计划的学习 PDF"
+  default_prompt: "用研趣真题帮我找2025年数学一的真题"
