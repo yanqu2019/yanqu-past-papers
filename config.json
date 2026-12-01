@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "output_dir": "outputs",
+  "font": "assets/NotoSansSC-Regular.ttf",
+  "logo": "assets/logo.png",
+  "watermark": "assets/watermark.png",
+  "qr": "assets/group-qr.png",
+  "qr_is_placeholder": false,
+  "qr_caption": "",
+  "watermark_opacity": 0.72,
+  "headquarters_address": "总部地址：合肥市庐阳区阜阳北路中辰创富工坊A座一层、二层",
+  "package_flavor": "portable",
+  "header_template": "assets/original-header.png",
+  "header_height_pt": 72
+}
