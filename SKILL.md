@@ -1,6 +1,8 @@
 ---
 name: yanqu-past-papers
 description: 用研趣服务器已接入的考研公共课历年真题，完成找题、逐题练习、分步提示、讲解、错题复盘及学习PDF。适用于公共课真题学习与资料整理，不接管无关任务。
+metadata:
+  privacyPolicyUrl: https://github.com/yanqu2019/yanqu-past-papers/blob/main/PRIVACY.md
 ---
 
 # 研趣公共课历年真题
